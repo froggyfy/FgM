@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "frogyfyy_giveaway",
+  "version": "${version}",
+  "name": "FrogyFyy_ Giveaway mod",
+  "description": "Twitch-only giveaway overlay and minigame control panel.",
+  "authors": [
+    "FrogyFyy_"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.frogyfyy.giveaway.FrogyGiveawayClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
